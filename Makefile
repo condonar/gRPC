@@ -40,4 +40,4 @@ run: build
 	@./bin/sso --config=./config/local.yaml
 
 test:
-	@go test ./tests 
+	@go test ./tests -v -count=1
